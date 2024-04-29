@@ -1,6 +1,7 @@
 The allure of virtual reality (VR) gaming is undeniable. As an entrepreneur looking to venture into this immersive world, understanding the setup costs is paramount. On my website, Rezovr, I’ve explored the financial journey of creating a VR gaming zone in detail.
 
 ## Initial Outlay: The First Step into Virtuality
+![](https://rezovr.com/augmented-reality-in-construction/)
 
 Embarking on a VR venture begins with an initial investment. This encompasses the high-tech VR headsets, robust gaming PCs, and the leasing or purchasing **of a suitable venue**. Grasping these costs is essential, as they lay the groundwork for your VR gaming zone. Dive deeper into the initial outlay on my [Rezovr post](https://rezovr.com/vr-gaming-zone-setup-cost/).
 
